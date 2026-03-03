@@ -1,0 +1,91 @@
+# Build artifacts and temporary files
+**/build/
+**/.gradle/
+**/gradle/
+**/.idea/
+**/.vscode/
+**/out/
+
+# Android specific
+*.apk
+*.ap_
+*.dex
+**/app/build/
+**/.externalNativeBuild
+local.properties
+
+# iOS specific
+**/DerivedData/
+**/xcuserdata/
+**/*.xcworkspace/xcuserdata/
+**/*.xcodeproj/xcuserdata/
+**/*.xccheckout
+**/*.moved-aside
+**/*.pbxuser
+**/*~.nib
+
+# Swift Package Manager
+**/.build/
+**/Packages/
+Package.pins
+Package.resolved
+
+# System files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+*.swo
+*~
+
+# Cache directories
+**/cache/
+**/.cache/
+**/tmp/
+
+# IDE files
+*.iml
+**/.settings/
+**/.project
+**/.classpath
+
+# OS generated files
+.directory
+*~
+
+# Node modules (if any)
+**/node_modules/
+
+# Dependency directories
+**/libs/
+**/dependencies/
+
+# Test coverage
+**/coverage/
+**/.nyc_output/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Documentation builds
+**/docs/build/
+**/_site/
+
+# Execution and demonstration scripts
+*.ps1
+!build.ps1
+!setup.ps1
+**/*execution*
+**/*demo*
+**/*run*
+**/*launch*
