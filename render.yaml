@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: tikvid-sdk-docs
+    env: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    region: oregon
+    buildCommand: ""
+    startCommand: ""
+    healthCheckPath: /
+    envVars:
+      - key: NODE_ENV
+        value: production
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
+    headers:
+      - path: /*
+        name: X-Frame-Options
+        value: DENY
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /docs/*
+        name: Cache-Control
+        value: public, max-age=3600
+    domains:
+      - tikvid-native-ad-sdk.onrender.com

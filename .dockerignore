@@ -1,0 +1,49 @@
+# Git
+.git/
+.gitignore
+
+# Build artifacts
+**/build/
+**/.gradle/
+**/out/
+**/target/
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+**/.settings/
+**/.project
+**/.classpath
+
+# OS files
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+*.swo
+
+# Node modules (if any)
+node_modules/
+npm-debug.log*
+
+# Logs
+*.log
+logs/
+
+# Cache directories
+.cache/
+.tmp/
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Dependency directories
+libs/
+dependencies/
